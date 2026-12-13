@@ -33,6 +33,9 @@
 #include "internal/navigationcommandsstate.h"
 #include "internal/uiengine.h"
 #include "internal/mainwindow.h"
+#ifdef MUSE_MODULE_ACTIONS_SUPPORT
+#include "internal/uiactionsregister.h"
+#endif
 #include "internal/uiconfiguration.h"
 #include "internal/uicontextconfiguration.h"
 #include "internal/uistate.h"
